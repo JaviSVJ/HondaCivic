@@ -1,12 +1,8 @@
-
-Metadata
-
-layout
-    default
-title
-    Práctica 4 - FollowLine IoT
-permalink
-    /practica4/
+---
+layout: default
+title: "Práctica 4 - FollowLine IoT"
+permalink: /practica4/
+---
 
 Práctica 4 - FollowLine IoT
 
