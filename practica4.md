@@ -1292,3 +1292,4 @@ Estamos satisfechos con el resultado obtenido: el coche consigue completar el ci
 - [Librería FastLED](https://github.com/FastLED/FastLED)
 - [Librería Adafruit MQTT](https://github.com/adafruit/Adafruit_MQTT_Library)
 - [Mosquitto](https://mosquitto.org/)
+- [Claude, para el simulador]
